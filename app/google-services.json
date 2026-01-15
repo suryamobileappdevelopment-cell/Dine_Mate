@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "839259043782",
+    "project_id": "dinemate-12332",
+    "storage_bucket": "dinemate-12332.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:839259043782:android:a4ef3dcc8382dccc14e4c7",
+        "android_client_info": {
+          "package_name": "com.example.dinemate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCAsDJsNxWSfgJ06GXxvgckOnWmkda_hj0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

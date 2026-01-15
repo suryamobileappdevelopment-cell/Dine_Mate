@@ -32,6 +32,11 @@
             android:exported="true"
             android:label="DineMate"
             android:theme="@style/Theme.DineMate" />
+        <activity
+            android:name=".HomeActivity"
+            android:exported="true"
+            android:label="DineMate"
+            android:theme="@style/Theme.DineMate" />
     </application>
 
 </manifest>
